@@ -8,7 +8,7 @@ app.use(bodyParser.json());
 
 // Fake in-memory DB
 const users = [];
-const SECRET_KEY = "JWT_SECRET"; // from lecture notes
+const SECRET_KEY = "JWT_SECRET"; 
 
 // Register Route
 app.post("/register", async (req, res) => {
